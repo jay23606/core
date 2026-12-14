@@ -218,7 +218,7 @@ func packDarwin(c *config.Config) error {
 		return err
 	}
 
-	err = exec.Run("cp", "-p", filepath.Base(c.Build.Output), filepath.Join(mpath, anm))
+	err = exec.Run("cp", "-p", filepath.Join(bpath, filepath.Base(bpath)), filepath.Join(mpath, anm))
 	if err != nil {
 		return err
 	}
